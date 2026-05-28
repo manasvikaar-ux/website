@@ -6,7 +6,7 @@ import {
 
 export const aboutTeam = z.array(aboutTeamMemberSchema).parse([
   {
-    bio: 'Driven by a belief that healing is a human right, not a privilege. Built Manasvikaar to be the space they once wished existed',
+    bio: 'Turning emotions into conversations, and conversations into care.',
     imgAlt: 'Moitree Sarkar',
     imgSrc: '/about/team/moitree.webp',
     name: 'Moitree Sarkar',
@@ -15,8 +15,8 @@ export const aboutTeam = z.array(aboutTeamMemberSchema).parse([
     shadowColor: 'bg-yellow-200',
   },
   {
-    bio: 'A licensed psychologist with a background in trauma-informed care and expressive therapies. Guides the therapeutic approach across all programmes.',
-    imgAlt: 'Lead Therapist Name',
+    bio: 'Turning mental health care into smoother, simpler digital experiences.',
+    imgAlt: 'Anksuh Hazra',
     imgSrc: '/about/team/ankush.webp',
     name: 'Anksuh Hazra',
     role: 'Technical Head',
